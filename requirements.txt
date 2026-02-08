@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+tensorflow
+python-dotenv
+mysql-connector-python
+bcrypt
